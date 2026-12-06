@@ -70986,3 +70986,38 @@
 2026-12-06 03:42:11,644 [INFO] Analyse terminee : 5 signaux, 1 appel(s) Gemini.
 2026-12-06 03:42:11,746 [INFO] Alertes email non configurees — ignorees.
 2026-12-06 03:42:11,748 [INFO] Collecte et analyse terminees avec succes.
+2026-12-06 12:55:02,911 [INFO] 🤖 Démarrage du bot de collecte de prix...
+2026-12-06 12:55:02,914 [INFO] ✅ Base de données initialisée : crypto_data.db
+2026-12-06 12:55:02,914 [INFO] 🌐 Requête CoinGecko (tentative 1/3)...
+2026-12-06 12:55:04,738 [INFO] ✅ 5 tokens récupérés avec succès
+2026-12-06 12:55:04,762 [INFO] 💾 5 prix sauvegardés à 2026-12-06T12:55:04.739183+00:00
+2026-12-06 12:55:04,763 [INFO] 🚨 ALERTE : BTC a bougé de 11.88% en 24h → candidat pour analyse IA
+2026-12-06 12:55:04,763 [INFO] 🚨 ALERTE : ETH a bougé de 10.47% en 24h → candidat pour analyse IA
+2026-12-06 12:55:04,763 [INFO] 🚨 ALERTE : BNB a bougé de 10.38% en 24h → candidat pour analyse IA
+2026-12-06 12:55:04,763 [INFO] 🚨 ALERTE : XRP a bougé de 9.52% en 24h → candidat pour analyse IA
+2026-12-06 12:55:04,763 [INFO] 🚨 ALERTE : SOL a bougé de 13.22% en 24h → candidat pour analyse IA
+2026-12-06 12:55:04,768 [INFO] 5 tokens en base de donnees.
+2026-12-06 12:55:04,768 [INFO] Lancement de l analyse IA...
+2026-12-06 12:55:04,771 [INFO] Analyse IA groupee avec Gemini gemini-2.5-flash-lite...
+2026-12-06 12:55:04,777 [INFO] 10.38% sur BINANCECOIN -> analyse (RSI: 29.6 | Tendance: baissiere)
+2026-12-06 12:55:04,780 [INFO] 11.88% sur BITCOIN -> analyse (RSI: 25.9 | Tendance: baissiere)
+2026-12-06 12:55:04,782 [INFO] 10.47% sur ETHEREUM -> analyse (RSI: 35.2 | Tendance: baissiere)
+2026-12-06 12:55:04,785 [INFO] 9.52% sur RIPPLE -> analyse (RSI: 27.4 | Tendance: baissiere)
+2026-12-06 12:55:04,787 [INFO] 13.22% sur SOLANA -> analyse (RSI: 33.5 | Tendance: baissiere)
+2026-12-06 12:55:05,245 [INFO] Appel Gemini unique pour 5 tokens...
+2026-12-06 12:55:05,253 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-06 12:55:06,908 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-06 12:55:06,916 [INFO] Contexte marche : Le marché montre une reprise généralisée après une période de baisse, avec la plupart des actifs affichant des gains significatifs sur 24 heures et des indicateurs de survente suggérant un potentiel de rebond.
+2026-12-06 12:55:06,917 [INFO] Signal BINANCECOIN -> BUY (70%) | Le RSI est en zone de survente et le prix a rebondi au-dessus de sa MA7, indiquant un potentiel de retournement haussier.
+2026-12-06 12:55:06,917 [INFO] Signal BITCOIN -> BUY (80%) | Le RSI est en forte survente et le prix montre une reprise vigoureuse, suggérant une opportunité d'achat dans un contexte de rebond du marché.
+2026-12-06 12:55:06,917 [INFO] Signal ETHEREUM -> HOLD (50%) | Le RSI est dans une zone neutre et le prix est proche de sa MA7, indiquant une tendance moins claire mais une stabilité relative.
+2026-12-06 12:55:06,917 [INFO] Signal RIPPLE -> BUY (60%) | Le RSI est en zone de survente et le prix a augmenté de manière significative, suggérant un potentiel de continuation du rebond.
+2026-12-06 12:55:06,917 [INFO] Signal SOLANA -> BUY (70%) | Le RSI est dans une zone neutre mais le prix a affiché la plus forte hausse sur 24h et est au-dessus de sa MA7, indiquant une dynamique haussière prometteuse.
+2026-12-06 12:55:06,922 [INFO] 📊 Signal sauvegardé : binancecoin → BUY (confiance: 70%)
+2026-12-06 12:55:06,923 [INFO] 📊 Signal sauvegardé : bitcoin → BUY (confiance: 80%)
+2026-12-06 12:55:06,924 [INFO] 📊 Signal sauvegardé : ethereum → HOLD (confiance: 50%)
+2026-12-06 12:55:06,925 [INFO] 📊 Signal sauvegardé : ripple → BUY (confiance: 60%)
+2026-12-06 12:55:06,926 [INFO] 📊 Signal sauvegardé : solana → BUY (confiance: 70%)
+2026-12-06 12:55:06,926 [INFO] Analyse terminee : 5 signaux, 1 appel(s) Gemini.
+2026-12-06 12:55:07,045 [INFO] Alertes email non configurees — ignorees.
+2026-12-06 12:55:07,047 [INFO] Collecte et analyse terminees avec succes.
