@@ -71056,3 +71056,38 @@
 2026-12-06 21:05:58,133 [INFO] Analyse terminee : 5 signaux, 1 appel(s) Gemini.
 2026-12-06 21:05:58,228 [INFO] Alertes email non configurees — ignorees.
 2026-12-06 21:05:58,230 [INFO] Collecte et analyse terminees avec succes.
+2026-12-07 03:00:57,568 [INFO] 🤖 Démarrage du bot de collecte de prix...
+2026-12-07 03:00:57,571 [INFO] ✅ Base de données initialisée : crypto_data.db
+2026-12-07 03:00:57,571 [INFO] 🌐 Requête CoinGecko (tentative 1/3)...
+2026-12-07 03:00:57,798 [INFO] ✅ 5 tokens récupérés avec succès
+2026-12-07 03:00:57,802 [INFO] 💾 5 prix sauvegardés à 2026-12-07T03:00:57.799643+00:00
+2026-12-07 03:00:57,803 [INFO] 🚨 ALERTE : BTC a bougé de 8.21% en 24h → candidat pour analyse IA
+2026-12-07 03:00:57,803 [INFO] 🚨 ALERTE : ETH a bougé de 7.57% en 24h → candidat pour analyse IA
+2026-12-07 03:00:57,803 [INFO] 🚨 ALERTE : BNB a bougé de 6.60% en 24h → candidat pour analyse IA
+2026-12-07 03:00:57,803 [INFO] 🚨 ALERTE : XRP a bougé de 5.51% en 24h → candidat pour analyse IA
+2026-12-07 03:00:57,803 [INFO] 🚨 ALERTE : SOL a bougé de 4.61% en 24h → candidat pour analyse IA
+2026-12-07 03:00:57,809 [INFO] 5 tokens en base de donnees.
+2026-12-07 03:00:57,809 [INFO] Lancement de l analyse IA...
+2026-12-07 03:00:57,812 [INFO] Analyse IA groupee avec Gemini gemini-2.5-flash-lite...
+2026-12-07 03:00:57,820 [INFO] 6.60% sur BINANCECOIN -> analyse (RSI: 27.6 | Tendance: baissiere)
+2026-12-07 03:00:57,823 [INFO] 8.21% sur BITCOIN -> analyse (RSI: 24.9 | Tendance: baissiere)
+2026-12-07 03:00:57,826 [INFO] 7.57% sur ETHEREUM -> analyse (RSI: 35.2 | Tendance: baissiere)
+2026-12-07 03:00:57,829 [INFO] 5.51% sur RIPPLE -> analyse (RSI: 26.1 | Tendance: baissiere)
+2026-12-07 03:00:57,832 [INFO] 4.61% sur SOLANA -> analyse (RSI: 32.1 | Tendance: baissiere)
+2026-12-07 03:00:58,352 [INFO] Appel Gemini unique pour 5 tokens...
+2026-12-07 03:00:58,363 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-07 03:00:59,911 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-07 03:00:59,921 [INFO] Contexte marche : Le marché montre des signes de reprise après une période de baisse, avec la plupart des actifs affichant des variations positives sur 24 heures et des RSI en zone de survente ou neutre, suggérant un potentiel de rebond.
+2026-12-07 03:00:59,921 [INFO] Signal BINANCECOIN -> BUY (70%) | Le RSI est en zone de survente (27.6) et le prix montre une reprise significative après une forte baisse, indiquant un potentiel de rebond.
+2026-12-07 03:00:59,921 [INFO] Signal BITCOIN -> BUY (80%) | Le RSI est fortement en zone de survente (24.9) et le prix a rebondi de manière significative, suggérant une opportunité d'achat avant une potentielle continuation de la hausse.
+2026-12-07 03:00:59,921 [INFO] Signal ETHEREUM -> HOLD (50%) | Le RSI est dans une zone neutre (35.2) et le prix est entre ses moyennes mobiles, indiquant une consolidation avant une direction claire.
+2026-12-07 03:00:59,922 [INFO] Signal RIPPLE -> BUY (60%) | Le RSI est en zone de survente (26.1) et le prix a montré une reprise, bien que moins prononcée que Bitcoin, suggérant un potentiel d'achat.
+2026-12-07 03:00:59,922 [INFO] Signal SOLANA -> HOLD (40%) | Le RSI est dans une zone neutre (32.1) et la tendance des moyennes mobiles reste baissière, suggérant une prudence avant un signal d'achat plus clair.
+2026-12-07 03:00:59,923 [INFO] 📊 Signal sauvegardé : binancecoin → BUY (confiance: 70%)
+2026-12-07 03:00:59,924 [INFO] 📊 Signal sauvegardé : bitcoin → BUY (confiance: 80%)
+2026-12-07 03:00:59,925 [INFO] 📊 Signal sauvegardé : ethereum → HOLD (confiance: 50%)
+2026-12-07 03:00:59,926 [INFO] 📊 Signal sauvegardé : ripple → BUY (confiance: 60%)
+2026-12-07 03:00:59,927 [INFO] 📊 Signal sauvegardé : solana → HOLD (confiance: 40%)
+2026-12-07 03:00:59,927 [INFO] Analyse terminee : 5 signaux, 1 appel(s) Gemini.
+2026-12-07 03:01:00,080 [INFO] Alertes email non configurees — ignorees.
+2026-12-07 03:01:00,082 [INFO] Collecte et analyse terminees avec succes.
