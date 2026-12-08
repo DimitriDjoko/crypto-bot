@@ -71139,3 +71139,30 @@
 2026-12-08 04:00:19,618 [INFO] Analyse terminee : 5 signaux, 1 appel(s) Gemini.
 2026-12-08 04:00:19,756 [INFO] Alertes email non configurees — ignorees.
 2026-12-08 04:00:19,757 [INFO] Collecte et analyse terminees avec succes.
+2026-12-08 15:22:56,197 [INFO] 🤖 Démarrage du bot de collecte de prix...
+2026-12-08 15:22:56,200 [INFO] ✅ Base de données initialisée : crypto_data.db
+2026-12-08 15:22:56,200 [INFO] 🌐 Requête CoinGecko (tentative 1/3)...
+2026-12-08 15:22:56,484 [INFO] ✅ 5 tokens récupérés avec succès
+2026-12-08 15:22:56,529 [INFO] 💾 5 prix sauvegardés à 2026-12-08T15:22:56.485828+00:00
+2026-12-08 15:22:56,530 [INFO] 🚨 ALERTE : SOL a bougé de -3.45% en 24h → candidat pour analyse IA
+2026-12-08 15:22:56,535 [INFO] 5 tokens en base de donnees.
+2026-12-08 15:22:56,536 [INFO] Lancement de l analyse IA...
+2026-12-08 15:22:56,539 [INFO] Analyse IA groupee avec Gemini gemini-2.5-flash-lite...
+2026-12-08 15:22:56,546 [INFO] 2.50% sur BINANCECOIN < 3.0% -> HOLD
+2026-12-08 15:22:56,548 [INFO] 0.82% sur BITCOIN < 3.0% -> HOLD
+2026-12-08 15:22:56,550 [INFO] 2.46% sur ETHEREUM < 3.0% -> HOLD
+2026-12-08 15:22:56,552 [INFO] 0.17% sur RIPPLE < 3.0% -> HOLD
+2026-12-08 15:22:56,554 [INFO] 3.45% sur SOLANA -> analyse (RSI: 25.5 | Tendance: baissiere forte)
+2026-12-08 15:22:56,911 [INFO] Appel Gemini unique pour 1 tokens...
+2026-12-08 15:22:56,920 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-08 15:22:57,809 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-08 15:22:57,816 [INFO] Contexte marche : Le marché crypto montre une tendance baissière marquée, avec une pression vendeuse significative affectant la plupart des actifs, y compris Solana.
+2026-12-08 15:22:57,816 [INFO] Signal SOLANA -> BUY (70%) | Le RSI est en zone de survente (25.5) et le prix est proche d'un support potentiel, suggérant une opportunité de rebond malgré la tendance baissière actuelle.
+2026-12-08 15:22:57,818 [INFO] 📊 Signal sauvegardé : solana → BUY (confiance: 70%)
+2026-12-08 15:22:57,819 [INFO] 📊 Signal sauvegardé : binancecoin → HOLD (confiance: 50%)
+2026-12-08 15:22:57,820 [INFO] 📊 Signal sauvegardé : bitcoin → HOLD (confiance: 50%)
+2026-12-08 15:22:57,821 [INFO] 📊 Signal sauvegardé : ethereum → HOLD (confiance: 50%)
+2026-12-08 15:22:57,822 [INFO] 📊 Signal sauvegardé : ripple → HOLD (confiance: 50%)
+2026-12-08 15:22:57,822 [INFO] Analyse terminee : 5 signaux, 1 appel(s) Gemini.
+2026-12-08 15:22:57,916 [INFO] Alertes email non configurees — ignorees.
+2026-12-08 15:22:57,918 [INFO] Collecte et analyse terminees avec succes.
