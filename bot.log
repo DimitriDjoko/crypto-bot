@@ -71216,3 +71216,32 @@
 2026-12-09 14:20:26,107 [INFO] Analyse terminee : 5 signaux, 1 appel(s) Gemini.
 2026-12-09 14:20:26,172 [INFO] Alertes email non configurees — ignorees.
 2026-12-09 14:20:26,174 [INFO] Collecte et analyse terminees avec succes.
+2026-12-10 05:30:38,315 [INFO] 🤖 Démarrage du bot de collecte de prix...
+2026-12-10 05:30:38,317 [INFO] ✅ Base de données initialisée : crypto_data.db
+2026-12-10 05:30:38,317 [INFO] 🌐 Requête CoinGecko (tentative 1/3)...
+2026-12-10 05:30:38,558 [INFO] ✅ 5 tokens récupérés avec succès
+2026-12-10 05:30:38,596 [INFO] 💾 5 prix sauvegardés à 2026-12-10T05:30:38.559024+00:00
+2026-12-10 05:30:38,597 [INFO] 🚨 ALERTE : ETH a bougé de 4.09% en 24h → candidat pour analyse IA
+2026-12-10 05:30:38,597 [INFO] 🚨 ALERTE : XRP a bougé de 3.47% en 24h → candidat pour analyse IA
+2026-12-10 05:30:38,601 [INFO] 5 tokens en base de donnees.
+2026-12-10 05:30:38,601 [INFO] Lancement de l analyse IA...
+2026-12-10 05:30:38,604 [INFO] Analyse IA groupee avec Gemini gemini-2.5-flash-lite...
+2026-12-10 05:30:38,611 [INFO] 0.75% sur BINANCECOIN < 3.0% -> HOLD
+2026-12-10 05:30:38,614 [INFO] 2.33% sur BITCOIN < 3.0% -> HOLD
+2026-12-10 05:30:38,616 [INFO] 4.09% sur ETHEREUM -> analyse (RSI: 40.7 | Tendance: baissiere)
+2026-12-10 05:30:38,619 [INFO] 3.47% sur RIPPLE -> analyse (RSI: 47.9 | Tendance: baissiere)
+2026-12-10 05:30:38,621 [INFO] 2.20% sur SOLANA < 3.0% -> HOLD
+2026-12-10 05:30:39,073 [INFO] Appel Gemini unique pour 2 tokens...
+2026-12-10 05:30:39,082 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-10 05:30:39,939 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-10 05:30:39,946 [INFO] Contexte marche : Le marché des cryptomonnaies montre une légère reprise avec des mouvements positifs sur 24 heures pour Ethereum et Ripple, bien que les moyennes mobiles indiquent une tendance baissière persistante.
+2026-12-10 05:30:39,947 [INFO] Signal ETHEREUM -> HOLD (60%) | Le RSI est neutre et le prix est en dessous de la MA25, indiquant une hésitation du marché malgré une récente hausse.
+2026-12-10 05:30:39,947 [INFO] Signal RIPPLE -> HOLD (50%) | Le RSI est neutre et le prix est en dessous de la MA25, suggérant une prudence nécessaire malgré une légère augmentation du prix.
+2026-12-10 05:30:40,037 [INFO] 📊 Signal sauvegardé : ethereum → HOLD (confiance: 60%)
+2026-12-10 05:30:40,159 [INFO] 📊 Signal sauvegardé : ripple → HOLD (confiance: 50%)
+2026-12-10 05:30:40,299 [INFO] 📊 Signal sauvegardé : binancecoin → HOLD (confiance: 50%)
+2026-12-10 05:30:40,421 [INFO] 📊 Signal sauvegardé : bitcoin → HOLD (confiance: 50%)
+2026-12-10 05:30:40,541 [INFO] 📊 Signal sauvegardé : solana → HOLD (confiance: 50%)
+2026-12-10 05:30:40,541 [INFO] Analyse terminee : 5 signaux, 1 appel(s) Gemini.
+2026-12-10 05:30:40,959 [INFO] Alertes email non configurees — ignorees.
+2026-12-10 05:30:40,961 [INFO] Collecte et analyse terminees avec succes.
