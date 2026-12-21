@@ -72075,3 +72075,38 @@
 2026-12-21 12:38:50,880 [INFO] Analyse terminee : 5 signaux, 1 appel(s) Gemini.
 2026-12-21 12:38:50,959 [INFO] Alertes email non configurees — ignorees.
 2026-12-21 12:38:50,961 [INFO] Collecte et analyse terminees avec succes.
+2026-12-21 21:28:20,136 [INFO] 🤖 Démarrage du bot de collecte de prix...
+2026-12-21 21:28:20,141 [INFO] ✅ Base de données initialisée : crypto_data.db
+2026-12-21 21:28:20,141 [INFO] 🌐 Requête CoinGecko (tentative 1/3)...
+2026-12-21 21:28:20,339 [INFO] ✅ 5 tokens récupérés avec succès
+2026-12-21 21:28:20,360 [INFO] 💾 5 prix sauvegardés à 2026-12-21T21:28:20.340165+00:00
+2026-12-21 21:28:20,360 [INFO] 🚨 ALERTE : BTC a bougé de -3.89% en 24h → candidat pour analyse IA
+2026-12-21 21:28:20,360 [INFO] 🚨 ALERTE : ETH a bougé de -4.84% en 24h → candidat pour analyse IA
+2026-12-21 21:28:20,360 [INFO] 🚨 ALERTE : BNB a bougé de -3.09% en 24h → candidat pour analyse IA
+2026-12-21 21:28:20,360 [INFO] 🚨 ALERTE : XRP a bougé de -4.49% en 24h → candidat pour analyse IA
+2026-12-21 21:28:20,360 [INFO] 🚨 ALERTE : SOL a bougé de -4.53% en 24h → candidat pour analyse IA
+2026-12-21 21:28:20,365 [INFO] 5 tokens en base de donnees.
+2026-12-21 21:28:20,365 [INFO] Lancement de l analyse IA...
+2026-12-21 21:28:20,368 [INFO] Analyse IA groupee avec Gemini gemini-2.5-flash-lite...
+2026-12-21 21:28:20,374 [INFO] 3.09% sur BINANCECOIN -> analyse (RSI: 43.6 | Tendance: haussiere)
+2026-12-21 21:28:20,377 [INFO] 3.89% sur BITCOIN -> analyse (RSI: 41.9 | Tendance: haussiere)
+2026-12-21 21:28:20,379 [INFO] 4.84% sur ETHEREUM -> analyse (RSI: 44.5 | Tendance: haussiere)
+2026-12-21 21:28:20,381 [INFO] 4.49% sur RIPPLE -> analyse (RSI: 38.9 | Tendance: haussiere)
+2026-12-21 21:28:20,384 [INFO] 4.53% sur SOLANA -> analyse (RSI: 47.8 | Tendance: haussiere)
+2026-12-21 21:28:20,765 [INFO] Appel Gemini unique pour 5 tokens...
+2026-12-21 21:28:20,775 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 21:28:22,576 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 21:28:22,584 [INFO] Contexte marche : Le marché des cryptomonnaies montre une tendance baissière généralisée sur les dernières 24 heures, avec tous les actifs analysés en territoire négatif, malgré des moyennes mobiles indiquant une tendance haussière sous-jacente.
+2026-12-21 21:28:22,584 [INFO] Signal BINANCECOIN -> HOLD (60%) | Le prix est en dessous de ses moyennes mobiles MA7 et MA25, et le RSI est neutre, suggérant une pause dans la tendance haussière actuelle.
+2026-12-21 21:28:22,584 [INFO] Signal BITCOIN -> HOLD (60%) | Malgré une tendance haussière des moyennes mobiles, le prix est en baisse et le RSI est neutre, indiquant une consolidation avant une potentielle reprise ou continuation de la baisse.
+2026-12-21 21:28:22,584 [INFO] Signal ETHEREUM -> HOLD (60%) | La correction actuelle place le prix sous les moyennes mobiles MA7 et MA25, avec un RSI neutre, suggérant une période d'attente avant de confirmer une nouvelle direction.
+2026-12-21 21:28:22,584 [INFO] Signal RIPPLE -> HOLD (50%) | Le prix est en baisse et sous ses moyennes mobiles, avec un RSI plus bas (38.9) mais toujours dans la zone neutre, indiquant une prudence nécessaire.
+2026-12-21 21:28:22,584 [INFO] Signal SOLANA -> HOLD (50%) | Bien que le RSI soit le plus élevé des cinq tokens (47.8), le prix est en dessous de ses moyennes mobiles, suggérant une consolidation après une période de baisse.
+2026-12-21 21:28:22,587 [INFO] 📊 Signal sauvegardé : binancecoin → HOLD (confiance: 60%)
+2026-12-21 21:28:22,593 [INFO] 📊 Signal sauvegardé : bitcoin → HOLD (confiance: 60%)
+2026-12-21 21:28:22,594 [INFO] 📊 Signal sauvegardé : ethereum → HOLD (confiance: 60%)
+2026-12-21 21:28:22,595 [INFO] 📊 Signal sauvegardé : ripple → HOLD (confiance: 50%)
+2026-12-21 21:28:22,596 [INFO] 📊 Signal sauvegardé : solana → HOLD (confiance: 50%)
+2026-12-21 21:28:22,596 [INFO] Analyse terminee : 5 signaux, 1 appel(s) Gemini.
+2026-12-21 21:28:23,046 [INFO] Alertes email non configurees — ignorees.
+2026-12-21 21:28:23,047 [INFO] Collecte et analyse terminees avec succes.
