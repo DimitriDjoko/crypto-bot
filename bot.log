@@ -72173,3 +72173,38 @@
 2026-12-22 18:49:49,726 [INFO] Analyse terminee : 5 signaux, 0 appel(s) Gemini.
 2026-12-22 18:49:49,935 [INFO] Alertes email non configurees — ignorees.
 2026-12-22 18:49:49,936 [INFO] Collecte et analyse terminees avec succes.
+2026-12-22 23:40:49,144 [INFO] 🤖 Démarrage du bot de collecte de prix...
+2026-12-22 23:40:49,148 [INFO] ✅ Base de données initialisée : crypto_data.db
+2026-12-22 23:40:49,149 [INFO] 🌐 Requête CoinGecko (tentative 1/3)...
+2026-12-22 23:40:49,369 [INFO] ✅ 5 tokens récupérés avec succès
+2026-12-22 23:40:49,375 [INFO] 💾 5 prix sauvegardés à 2026-12-22T23:40:49.370992+00:00
+2026-12-22 23:40:49,375 [INFO] 🚨 ALERTE : BTC a bougé de 6.89% en 24h → candidat pour analyse IA
+2026-12-22 23:40:49,376 [INFO] 🚨 ALERTE : ETH a bougé de 4.24% en 24h → candidat pour analyse IA
+2026-12-22 23:40:49,376 [INFO] 🚨 ALERTE : BNB a bougé de 4.59% en 24h → candidat pour analyse IA
+2026-12-22 23:40:49,376 [INFO] 🚨 ALERTE : XRP a bougé de 3.47% en 24h → candidat pour analyse IA
+2026-12-22 23:40:49,376 [INFO] 🚨 ALERTE : SOL a bougé de 4.60% en 24h → candidat pour analyse IA
+2026-12-22 23:40:49,382 [INFO] 5 tokens en base de donnees.
+2026-12-22 23:40:49,382 [INFO] Lancement de l analyse IA...
+2026-12-22 23:40:49,385 [INFO] Analyse IA groupee avec Gemini gemini-2.5-flash-lite...
+2026-12-22 23:40:49,393 [INFO] 4.59% sur BINANCECOIN -> analyse (RSI: 54.0 | Tendance: baissiere)
+2026-12-22 23:40:49,396 [INFO] 6.89% sur BITCOIN -> analyse (RSI: 54.5 | Tendance: baissiere)
+2026-12-22 23:40:49,399 [INFO] 4.24% sur ETHEREUM -> analyse (RSI: 47.2 | Tendance: baissiere)
+2026-12-22 23:40:49,402 [INFO] 3.47% sur RIPPLE -> analyse (RSI: 42.9 | Tendance: baissiere)
+2026-12-22 23:40:49,405 [INFO] 4.60% sur SOLANA -> analyse (RSI: 50.9 | Tendance: baissiere)
+2026-12-22 23:40:49,939 [INFO] Appel Gemini unique pour 5 tokens...
+2026-12-22 23:40:49,954 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 23:40:51,602 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 23:40:51,613 [INFO] Contexte marche : Le marché montre une reprise généralisée avec des gains significatifs sur 24 heures pour la plupart des actifs, malgré des moyennes mobiles indiquant une tendance baissière récente.
+2026-12-22 23:40:51,613 [INFO] Signal BINANCECOIN -> HOLD (60%) | Le prix a fortement augmenté pour dépasser les moyennes mobiles, mais la tendance des moyennes mobiles reste baissière, suggérant une prudence.
+2026-12-22 23:40:51,613 [INFO] Signal BITCOIN -> BUY (70%) | Le Bitcoin a affiché une forte hausse de 24h, dépassant ses moyennes mobiles, ce qui, combiné à un RSI neutre, suggère un potentiel de continuation haussière.
+2026-12-22 23:40:51,613 [INFO] Signal ETHEREUM -> HOLD (50%) | Bien qu'en hausse, Ethereum reste sous ses moyennes mobiles et son RSI est plus bas, indiquant une reprise moins convaincante que d'autres actifs.
+2026-12-22 23:40:51,613 [INFO] Signal RIPPLE -> HOLD (40%) | Ripple a connu une hausse modérée avec un RSI bas, mais la tendance des moyennes mobiles reste baissière et la performance est moins impressionnante que celle du Bitcoin.
+2026-12-22 23:40:51,613 [INFO] Signal SOLANA -> BUY (65%) | Solana a enregistré une forte hausse et son prix a dépassé ses moyennes mobiles, avec un RSI proche de la neutralité, indiquant un momentum haussier prometteur.
+2026-12-22 23:40:51,620 [INFO] 📊 Signal sauvegardé : binancecoin → HOLD (confiance: 60%)
+2026-12-22 23:40:51,622 [INFO] 📊 Signal sauvegardé : bitcoin → BUY (confiance: 70%)
+2026-12-22 23:40:51,623 [INFO] 📊 Signal sauvegardé : ethereum → HOLD (confiance: 50%)
+2026-12-22 23:40:51,624 [INFO] 📊 Signal sauvegardé : ripple → HOLD (confiance: 40%)
+2026-12-22 23:40:51,625 [INFO] 📊 Signal sauvegardé : solana → BUY (confiance: 65%)
+2026-12-22 23:40:51,625 [INFO] Analyse terminee : 5 signaux, 1 appel(s) Gemini.
+2026-12-22 23:40:51,748 [INFO] Alertes email non configurees — ignorees.
+2026-12-22 23:40:51,750 [INFO] Collecte et analyse terminees avec succes.
