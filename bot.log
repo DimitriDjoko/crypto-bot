@@ -73031,3 +73031,24 @@
 2026-12-31 18:26:05,561 [INFO] Analyse terminee : 5 signaux, 0 appel(s) Gemini.
 2026-12-31 18:26:05,679 [INFO] Alertes email non configurees — ignorees.
 2026-12-31 18:26:05,680 [INFO] Collecte et analyse terminees avec succes.
+2027-01-01 00:00:18,515 [INFO] 🤖 Démarrage du bot de collecte de prix...
+2027-01-01 00:00:18,517 [INFO] ✅ Base de données initialisée : crypto_data.db
+2027-01-01 00:00:18,517 [INFO] 🌐 Requête CoinGecko (tentative 1/3)...
+2027-01-01 00:00:23,015 [INFO] ✅ 5 tokens récupérés avec succès
+2027-01-01 00:00:23,040 [INFO] 💾 5 prix sauvegardés à 2027-01-01T00:00:23.016539+00:00
+2027-01-01 00:00:23,044 [INFO] 5 tokens en base de donnees.
+2027-01-01 00:00:23,044 [INFO] Lancement de l analyse IA...
+2027-01-01 00:00:23,046 [INFO] Analyse IA groupee avec Gemini gemini-2.5-flash-lite...
+2027-01-01 00:00:23,052 [INFO] 0.05% sur BINANCECOIN < 3.0% -> HOLD
+2027-01-01 00:00:23,054 [INFO] 1.24% sur BITCOIN < 3.0% -> HOLD
+2027-01-01 00:00:23,055 [INFO] 0.13% sur ETHEREUM < 3.0% -> HOLD
+2027-01-01 00:00:23,057 [INFO] 2.30% sur RIPPLE < 3.0% -> HOLD
+2027-01-01 00:00:23,059 [INFO] 0.96% sur SOLANA < 3.0% -> HOLD
+2027-01-01 00:00:23,060 [INFO] 📊 Signal sauvegardé : binancecoin → HOLD (confiance: 50%)
+2027-01-01 00:00:23,061 [INFO] 📊 Signal sauvegardé : bitcoin → HOLD (confiance: 50%)
+2027-01-01 00:00:23,062 [INFO] 📊 Signal sauvegardé : ethereum → HOLD (confiance: 50%)
+2027-01-01 00:00:23,063 [INFO] 📊 Signal sauvegardé : ripple → HOLD (confiance: 50%)
+2027-01-01 00:00:23,065 [INFO] 📊 Signal sauvegardé : solana → HOLD (confiance: 50%)
+2027-01-01 00:00:23,065 [INFO] Analyse terminee : 5 signaux, 0 appel(s) Gemini.
+2027-01-01 00:00:23,258 [INFO] Alertes email non configurees — ignorees.
+2027-01-01 00:00:23,258 [INFO] Collecte et analyse terminees avec succes.
